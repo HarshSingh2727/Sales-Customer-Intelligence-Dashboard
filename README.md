@@ -2,7 +2,7 @@
 
 A one-page Power BI dashboard analysing sales performance from January to December 2025: revenue, profit, products, regions and monthly trend.
 
-[View the dashboard (PDF)](Sales_Customer_Intelligence.pdf)
+[View the dashboard (PDF)](Sales_Customer_Intelligence (2).pdf)
 
 ## Business questions
 - How much revenue and profit did the business make?
